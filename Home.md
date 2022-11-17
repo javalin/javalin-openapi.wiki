@@ -1,5 +1,5 @@
 Compile-time OpenAPI integration for Javalin 5.x ecosystem.
 
-* [Installation](1.%20Installation.md) - How to install plugin in Gradle/Maven
-* [Setup](2.%20Setup.md) - Enable OpenApi plugin & Swagger/ReDoc
-* [Features](3.%20Features.md) - List of features provided by this plugin
+* [Installation](https://github.com/javalin/javalin-openapi/wiki/1.-Installation) - How to install plugin in Gradle/Maven
+* [Setup](https://github.com/javalin/javalin-openapi/wiki/2.-Setup- Enable OpenApi plugin & Swagger/ReDoc
+* [Features](https://github.com/javalin/javalin-openapi/wiki/3.-Features) - List of features provided by this plugin
